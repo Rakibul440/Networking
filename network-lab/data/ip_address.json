@@ -1,0 +1,128 @@
+[
+    {
+        "ifindex": 1,
+        "ifname": "lo",
+        "flags": [
+            "LOOPBACK",
+            "UP",
+            "LOWER_UP"
+        ],
+        "mtu": 65536,
+        "qdisc": "noqueue",
+        "operstate": "UNKNOWN",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "loopback",
+        "address": "00:00:00:00:00:00",
+        "broadcast": "00:00:00:00:00:00",
+        "addr_info": [
+            {
+                "family": "inet",
+                "local": "127.0.0.1",
+                "prefixlen": 8,
+                "scope": "host",
+                "label": "lo",
+                "valid_life_time": 4294967295,
+                "preferred_life_time": 4294967295
+            },
+            {
+                "family": "inet6",
+                "local": "::1",
+                "prefixlen": 128,
+                "scope": "host",
+                "noprefixroute": true,
+                "valid_life_time": 4294967295,
+                "preferred_life_time": 4294967295
+            }
+        ]
+    },
+    {
+        "ifindex": 2,
+        "ifname": "eno1",
+        "flags": [
+            "NO-CARRIER",
+            "BROADCAST",
+            "MULTICAST",
+            "UP"
+        ],
+        "mtu": 1500,
+        "qdisc": "fq_codel",
+        "operstate": "DOWN",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "48:9e:bd:74:5d:64",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "altnames": [
+            "enp1s0",
+            "enx489ebd745d64"
+        ],
+        "addr_info": []
+    },
+    {
+        "ifindex": 3,
+        "ifname": "wlo1",
+        "flags": [
+            "BROADCAST",
+            "MULTICAST",
+            "UP",
+            "LOWER_UP"
+        ],
+        "mtu": 1500,
+        "qdisc": "noqueue",
+        "operstate": "UP",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "80:d2:1d:ee:db:e1",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "altnames": [
+            "wlp2s0",
+            "wlx80d21deedbe1"
+        ],
+        "addr_info": [
+            {
+                "family": "inet",
+                "local": "10.221.75.25",
+                "prefixlen": 24,
+                "broadcast": "10.221.75.255",
+                "scope": "global",
+                "dynamic": true,
+                "noprefixroute": true,
+                "label": "wlo1",
+                "valid_life_time": 1948,
+                "preferred_life_time": 1948
+            },
+            {
+                "family": "inet6",
+                "local": "2402:3a80:470c:d9c9:a767:1f0:e6be:d11e",
+                "prefixlen": 64,
+                "scope": "global",
+                "temporary": true,
+                "dynamic": true,
+                "valid_life_time": 7045,
+                "preferred_life_time": 7045
+            },
+            {
+                "family": "inet6",
+                "local": "2402:3a80:470c:d9c9:1732:56f8:bbab:1aad",
+                "prefixlen": 64,
+                "scope": "global",
+                "dynamic": true,
+                "mngtmpaddr": true,
+                "noprefixroute": true,
+                "valid_life_time": 7045,
+                "preferred_life_time": 7045
+            },
+            {
+                "family": "inet6",
+                "local": "fe80::a21c:5234:a38c:e30",
+                "prefixlen": 64,
+                "scope": "link",
+                "noprefixroute": true,
+                "valid_life_time": 4294967295,
+                "preferred_life_time": 4294967295
+            }
+        ]
+    }
+]

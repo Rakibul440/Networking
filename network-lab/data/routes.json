@@ -1,0 +1,20 @@
+[
+    {
+        "dst": "default",
+        "gateway": "10.221.75.223",
+        "dev": "wlo1",
+        "protocol": "dhcp",
+        "prefsrc": "10.221.75.25",
+        "metric": 600,
+        "flags": []
+    },
+    {
+        "dst": "10.221.75.0/24",
+        "dev": "wlo1",
+        "protocol": "kernel",
+        "scope": "link",
+        "prefsrc": "10.221.75.25",
+        "metric": 600,
+        "flags": []
+    }
+]
